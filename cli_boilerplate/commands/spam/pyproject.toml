@@ -1,0 +1,17 @@
+[project]
+name = "spam"
+dynamic = ["version"]
+description = "The description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cli-boilerplate = "cli_boilerplate.commands.spam:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "cli_boilerplate/commands/spam/__init__.py"
